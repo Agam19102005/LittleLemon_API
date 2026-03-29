@@ -1,0 +1,8 @@
+admin
+admin123
+
+
+users:
+manager1- man12345
+delivery1- deli12345
+user1- us123456
